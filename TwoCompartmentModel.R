@@ -14,8 +14,8 @@ numts <- 150
 agwsmax1 <- 5.0
 agwsmax2 <- 1.0
 
-c1 <- 0.95
-c2 <- 0.98
+c1 <- 0.98
+c2 <- 0.95
 
 tmethod <- "tmax"
 
