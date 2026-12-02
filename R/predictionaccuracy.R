@@ -1,12 +1,14 @@
 #' @title PredictionAccuracy
 #' @name PredictionAccuracy
 #' @description Baseflow workflow event accuracy
-#' @details A function to evaluate all identified baseflow events in the baseflow workflow.
-#' All events are evaluated using forecasted vs observed flow based on a constant or variable AGWRC.
-#' MAE, RMSE, MAPE, Bias and r2 for each event and each day is provided.
-#' @param flow_csv df of all daily flow data for USGS gage. Minimum columns: Date, Observed column
-#' @param baseflow_csv df of all baseflow events daily flow data, filtered for minimum event duration.
-#' Minimum required columns: GroupID, Date, and Flow
+#' @details A function to evaluate all identified baseflow events in the
+#'   baseflow workflow. All events are evaluated using forecasted vs observed
+#'   flow based on a constant or variable AGWRC. MAE, RMSE, MAPE, Bias and r2
+#'   for each event and each day is provided.
+#' @param flow_csv df of all daily flow data for USGS gage. Minimum columns:
+#'   Date, Observed column
+#' @param baseflow_csv df of all baseflow events daily flow data, filtered for
+#'   minimum event duration. Minimum required columns: GroupID, Date, and Flow
 #' @param days num vector of desired projected day data
 #' @param AGWRC numeric or character. The decay coefficient to regress Q0 for
 #'   forecast. May be a single numeric to allow for a constant forecast or a
