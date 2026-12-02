@@ -69,11 +69,8 @@ vector inputs of days and AGWRC. Alternatively, allows for calculation of AGWRC
 via AGWRC = "lm_constant" or AGWRC = "lm_variable"
 }
 \examples{
-GageID <- "02040000"
-reg_lm <- read.csv(
-  paste0("https://deq1.bse.vt.edu/usgs/agws/baseflow_regression_df_",
-  GageID, ".csv")
-)
+\dontrun{
+# GageID <- "02040000"
 forwardForecast(Q0 = 100, days = 1:90, AGWRC = 0.97)
 forwardForecast(Q0 = 100, days = 1:90, AGWRC = rnorm(90, 0.97, 0.001))
 forwardForecast(Q0 = 100, days = 1:90, AGWRC = "lm_constant", m = reg_lm$m, b = reg_lm$b)
@@ -88,4 +85,5 @@ forwardForecast(Q0 = 100, days = 1:90, AGWRC = "lm_variable",
                 m = reg_lm$m, b = reg_lm$b,
                 low_flow_limit = reg_lm$low_Q, low_agwrc_limit = reg_lm$low_Q_agwrc,
                 high_flow_limit = reg_lm$high_Q, high_agwrc_limit = reg_lm$high_Q_agwrc)
+}
 }

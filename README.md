@@ -38,6 +38,10 @@ devtools::install_github("HARPgroup/baseflow_storage", ref = "packageinitialize"
 <!-- badges: end -->
 
 ### Patch Notes:
+V 0.0.11 December 02, 2026
+1. Added the `multi_regression_curve()` function to allow for standardized
+regional curve analysis
+
 V 0.0.10 November 17, 2026
 1. Added the `PrecitionAccuracy()` and its non-exported `summary_stats()`
 functions to the library to support case study Rmd

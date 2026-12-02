@@ -7,10 +7,11 @@
 PredictionAccuracy(flow_csv, baseflow_csv, days = c(0:15), AGWRC, m, b)
 }
 \arguments{
-\item{flow_csv}{df of all daily flow data for USGS gage. Minimum columns: Date, Observed column}
+\item{flow_csv}{df of all daily flow data for USGS gage. Minimum columns:
+Date, Observed column}
 
-\item{baseflow_csv}{df of all baseflow events daily flow data, filtered for minimum event duration.
-Minimum required columns: GroupID, Date, and Flow}
+\item{baseflow_csv}{df of all baseflow events daily flow data, filtered for
+minimum event duration. Minimum required columns: GroupID, Date, and Flow}
 
 \item{days}{num vector of desired projected day data}
 
@@ -39,7 +40,8 @@ A list with 3 df,
 Baseflow workflow event accuracy
 }
 \details{
-A function to evaluate all identified baseflow events in the baseflow workflow.
-All events are evaluated using forecasted vs observed flow based on a constant or variable AGWRC.
-MAE, RMSE, MAPE, Bias and r2 for each event and each day is provided.
+A function to evaluate all identified baseflow events in the
+baseflow workflow. All events are evaluated using forecasted vs observed
+flow based on a constant or variable AGWRC. MAE, RMSE, MAPE, Bias and r2
+for each event and each day is provided.
 }

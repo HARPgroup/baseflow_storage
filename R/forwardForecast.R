@@ -128,11 +128,12 @@ single_forecast <- function(Q0, AGWRC, days){
 #' @return A data frame containing the days, forecast flows and AGWRCs used in
 #'   the forecast
 #' @examples
-#' GageID <- "02040000"
-#' reg_lm <- read.csv(
-#'   paste0("https://deq1.bse.vt.edu/usgs/agws/baseflow_regression_df_",
-#'   GageID, ".csv")
-#' )
+#' \dontrun{
+#' # GageID <- "02040000"
+# reg_lm <- read.csv(
+#   paste0("https://deq1.bse.vt.edu:443/usgs/agws/baseflow_regression_df_",
+#   GageID, ".csv")
+# )
 #' forwardForecast(Q0 = 100, days = 1:90, AGWRC = 0.97)
 #' forwardForecast(Q0 = 100, days = 1:90, AGWRC = rnorm(90, 0.97, 0.001))
 #' forwardForecast(Q0 = 100, days = 1:90, AGWRC = "lm_constant", m = reg_lm$m, b = reg_lm$b)
@@ -147,6 +148,7 @@ single_forecast <- function(Q0, AGWRC, days){
 #'                 m = reg_lm$m, b = reg_lm$b,
 #'                 low_flow_limit = reg_lm$low_Q, low_agwrc_limit = reg_lm$low_Q_agwrc,
 #'                 high_flow_limit = reg_lm$high_Q, high_agwrc_limit = reg_lm$high_Q_agwrc)
+#' }
 #' @export
 forwardForecast <- function(Q0, days = 0:90, AGWRC, m, b,
                             low_flow_limit = NULL, low_agwrc_limit = NULL,
